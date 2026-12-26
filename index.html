@@ -7,7 +7,7 @@
 <meta name="description" content="Plan a holiday in India with Bhavika Dama. Explore Kashmir, Kerala, Goa, the Char Dham circuit and more with Dama Holidays.">
 <meta name="theme-color" content="#10255a">
 <link rel="icon" href="images/logo.webp">
-<link rel="preload" href="images/himachal.jpg" as="image">
+<link rel="preload" href="images/kashmir-valley.webp" as="image">
 <link rel="preload" href="fonts/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script defer src="business.js"></script>
@@ -15,6 +15,10 @@
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 6v12M16 6v12" stroke-width="3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></symbol>
 <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
 <symbol id="phone" viewBox="0 0 24 24"><path d="M7.7 2.3H4A2 2 0 0 0 2.1 4.5c.8 9.3 8.1 16.6 17.4 17.4a2 2 0 0 0 2.2-2v-3.7a2 2 0 0 0-1.5-1.9l-3.7-.9a2 2 0 0 0-2 .6l-1.4 1.5a16 16 0 0 1-4.6-4.6L10 9.5a2 2 0 0 0 .6-2l-.9-3.7a2 2 0 0 0-2-1.5Z"/></symbol>
 <symbol id="wa" viewBox="0 0 24 24"><path d="M3.8 17.1 2.4 22l5.1-1.3a9.8 9.8 0 1 0-3.7-3.6Z"/><path fill="currentColor" stroke="none" d="M8.4 6.6c-.5 0-1.6 1-1.6 2.5 0 1.4 1 3.2 3 5.1s4.5 2.9 5.8 2.6c1.4-.3 2.1-1.2 2-2.4 0-.3-2.6-1.6-2.9-1.5-.3 0-.8 1-1.2 1.3-.2.2-.5.2-.8 0-1.6-.7-2.4-1.6-3.1-2.7-.2-.4.2-.6.6-1.2.3-.4.2-.7.1-1l-.9-2.2c-.2-.5-.5-.5-1-.5Z"/></symbol>
@@ -33,7 +37,7 @@
 <header><div class="wrap nav-bar">
 <a class="logo" href="#home" aria-label="Dama Holidays home"><img src="images/logo.webp" alt="Dama Holidays"></a>
 <nav id="navigation" aria-label="Main navigation">
-<a href="#home" aria-current="page">Home</a><a href="#trips">Destinations</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+<a href="#home" aria-current="page">Home</a><a href="#featured-tour">Featured Tour</a><a href="#trips">Destinations</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
 </nav>
 <div class="actions"><a class="phone" href="tel:+918169464449"><svg><use href="#phone"/></svg>+91 81694 64449</a>
 <a href="#contact" class="btn primary"><svg><use href="#fly"/></svg>Plan My Trip</a>
@@ -41,21 +45,44 @@
 </div></header>
 <main id="main">
 <section class="hero" id="home" aria-label="Holiday inspiration" aria-roledescription="carousel">
-<div id="scenes"><img src="images/himachal.jpg" class="visible" alt="" fetchpriority="high"></div>
+<div id="scenes"><img src="images/kashmir-valley.webp" class="visible" alt="" fetchpriority="high"></div>
 <div class="wrap hero-content">
 <div class="intro">
 <h1>Explore India,<br><em>your way.</em><svg class="trail" aria-hidden="true" viewBox="0 0 200 85"><path d="M3 60C68 89 112 16 78 18 36 20 79 105 157 26" stroke-dasharray="5 6"/><use href="#plane" width="39" height="39" x="150" y="0" transform="rotate(54 169 20)"/></svg></h1>
-<p>Custom family holidays, weekend getaways and spiritual tours across India.</p>
+<p>Family holidays, weekend getaways and pilgrimages across India, planned around you.</p>
 <div class="buttons"><a href="#trips" class="btn yellow"><svg><use href="#compass"/></svg>Explore Trips</a>
 <a class="btn glass whatsapp" href="https://wa.me/918169464449" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chat on WhatsApp</a></div>
 </div>
-<div class="scene-controls"><button aria-label="Previous destination" id="previous"><svg><use href="#prev"/></svg></button>
+<div class="scene-controls"><button id="autoplay" aria-label="Pause slideshow"><svg aria-hidden="true"><use href="#pause"/></svg></button><button aria-label="Previous destination" id="previous"><svg><use href="#prev"/></svg></button>
 <button aria-label="Next destination" id="nextScene"><svg><use href="#next"/></svg></button>
 <div id="dots"></div>
-<div class="place" id="location" aria-live="polite"><svg><use href="#pin"/></svg><span>Himachal Pradesh, India</span></div>
+<div class="place" id="location" aria-live="polite"><svg><use href="#pin"/></svg><span>Pahalgam, Kashmir</span></div>
 </div>
 </div>
 </section>
+<form class="wrap finder" id="finder" role="search" aria-label="Find a trip in India">
+  <div class="find-field">
+    <svg aria-hidden="true"><use href="#pin"/></svg>
+    <label>Destination<input id="query" type="search" name="query" placeholder="Where in India?" list="ideas" autocomplete="off" maxlength="75"></label>
+    <datalist id="ideas"></datalist>
+  </div>
+  <div class="find-field">
+    <svg aria-hidden="true"><use href="#compass"/></svg>
+    <label>Travel style<select id="style" name="interest">
+      <option value="">All styles</option>
+      <option>Mountains</option><option value="Beaches &amp; backwaters">Coastal</option><option>Heritage</option>
+      <option>Pilgrimage</option><option>Nature</option>
+    </select></label>
+  </div>
+  <div class="find-field">
+    <svg aria-hidden="true"><use href="#calendar"/></svg>
+    <label>Duration<select id="length" name="duration">
+      <option value="">Any length</option><option value="short">2–4 days</option><option value="week">5–7 days</option>
+      <option value="flexible">Flexible</option>
+    </select></label>
+  </div>
+  <button class="btn primary" type="submit"><svg aria-hidden="true"><use href="#search"/></svg>Find Trips</button>
+</form>
 <section class="wrap highlight" id="featured-tour" aria-labelledby="featured-title">
   <div class="tour-feature">
     <button class="poster-preview" aria-label="Enlarge Mallikarjun tour poster" aria-haspopup="dialog" data-poster>
@@ -69,7 +96,7 @@
         <span><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/></svg>13–17 February</span>
         <span><svg aria-hidden="true"><use href="#pin"/></svg>Srisailam, Andhra Pradesh</span>
       </div>
-      <p>Join the Divine Darshan Tour for Mallikarjun Jyotirlinga darshan at Srisailam Temple and a visit to the Krishna River.</p>
+      <p>Spend five days on the Divine Darshan Tour, with time for darshan at Srisailam Temple and a visit to the Krishna River.</p>
       <div class="feature-actions">
         <a class="btn primary" id="tour-enquiry" href="https://wa.me/918169464449" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Check dates on WhatsApp</a>
         <button class="view-poster" data-poster aria-haspopup="dialog">View full poster</button>
@@ -90,15 +117,18 @@
 <div id="filters" role="group" aria-label="Filter trips">
 <button aria-pressed="true">All Trips</button><button aria-pressed="false">Holidays</button><button aria-pressed="false">Pilgrimage</button>
 </div></div>
+<div id="results" hidden><span id="result-text" role="status"></span><div class="search-actions"><a href="#finder">Edit search</a><button id="clear-search">Clear</button></div></div>
 <div id="cards" aria-live="polite"></div>
+<div id="no-matches" hidden><h3>Let’s plan a custom trip</h3><p>Try a different destination or trip length, or ask Bhavika for a personalised quote.</p><button class="btn primary" id="custom-quote">Request Quote</button></div>
+<div class="expand-row"><button id="show-trips" class="btn" aria-expanded="false" aria-controls="cards"></button></div>
 </section>
 <section class="section tint" id="services"><div class="wrap">
 <div class="label">Our services</div><h2>How we help you travel</h2>
 <div class="services">
-<article><svg><use href="#mountain"/></svg><h3>Family holidays</h3><p>Plan a trip across India with room for sightseeing, rest days and family time.</p></article>
-<article><svg><use href="#compass"/></svg><h3>Weekend getaways</h3><p>Spend a few days by the sea or in the hills, with travel times that fit your weekend.</p></article>
-<article><svg><use href="#bag"/></svg><h3>Flights &amp; hotels</h3><p>Compare flight timings, room options and locations around your travel dates.</p></article>
-<article><svg><use href="#temple"/></svg><h3>Pilgrimage tours</h3><p>Plan temple visits, transfers and rest stops around your darshan schedule.</p></article>
+<article><svg><use href="#mountain"/></svg><h3>Family holidays</h3><p>Choose rooms for your family, set a comfortable pace and leave space for an extra day at a favourite stop.</p></article>
+<article><svg><use href="#compass"/></svg><h3>Weekend getaways</h3><p>Give us your starting city and the time you have. We’ll suggest a short break with less time on the road.</p></article>
+<article><svg><use href="#bag"/></svg><h3>Flights &amp; hotels</h3><p>Compare flight times and hotel locations, then plan transfers around check-in and your return journey.</p></article>
+<article><svg><use href="#temple"/></svg><h3>Pilgrimage tours</h3><p>Plan temple visits around darshan, walking distances and rest breaks for everyone in your group.</p></article>
 </div></div></section>
 <section class="section wrap about" id="about">
 <div class="photo-stack"><img loading="lazy" src="images/home.jpg" alt="Sunset over a quiet tropical beach"><img loading="lazy" src="images/tajmahal.jpg" alt="Taj Mahal in Agra"></div>
@@ -108,6 +138,21 @@
 <p id="experience" hidden></p><a href="#contact" class="btn primary">Talk to Bhavika</a></div>
 </section>
 <section class="section tint" id="reviews" hidden><div class="wrap"><div class="label">Traveller stories</div><h2>In their own words</h2><div id="quotes"></div></div></section>
+<section id="faq" class="wrap section faq-section" aria-labelledby="faq-title">
+  <div>
+    <div class="label">Travel questions</div>
+    <h2 id="faq-title">Before you go</h2>
+    <p>Travelling with children, planning a yatra or working around school holidays? Tell Bhavika what matters most to your group.</p>
+    <a class="btn whatsapp" href="https://wa.me/918169464449" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Ask Bhavika</a>
+  </div>
+  <div class="questions">
+    <details name="question" open><summary>What should I share for an accurate quote?</summary><p>Start with your destination and travel month. In WhatsApp, add your departure city, number of adults and children, preferred room arrangements and budget per person.</p></details>
+    <details name="question"><summary>Can we change the stops or trip length?</summary><p>Yes. The durations are starting points. You can ask for extra nights, shorter drives, a different starting city or time to explore on your own.</p></details>
+    <details name="question"><summary>What does the package price include?</summary><p>Inclusions depend on the trip. Ask for a breakdown of hotels, meals, transport, sightseeing, entry tickets and taxes. Confirm any separate flight or train fares before booking.</p></details>
+    <details name="question"><summary>How do we plan a family pilgrimage?</summary><p>Share the temples you want to visit, any walking limitations and how often your group would like to stop. Check current registration, access and opening dates before finalising travel.</p></details>
+    <details name="question"><summary>Does a WhatsApp enquiry confirm my booking?</summary><p>No. You can review the message before sending it. Ask Bhavika to confirm availability, the final price and cancellation terms before you make a payment.</p></details>
+  </div>
+</section>
 <section id="contact" class="section"><div class="wrap contact-layout">
 <div class="contact-info"><div class="label">Get in touch</div><h2>Plan your next trip</h2>
 <p>Tell us where you’d like to go and when. Bhavika will help you plan your trip and prepare a personalised quote.</p>
@@ -129,6 +174,6 @@
 </form>
 </div><div id="map" class="wrap" hidden></div></section>
 </main>
-<footer><div class="wrap"><span>© <span id="year"></span> Dama Holidays</span><a href="#home">Back to top</a></div></footer>
+<footer><div class="wrap"><span>© <span id="year"></span> Dama Holidays</span><div class="foot-links"><a href="#trips">Trips</a><a href="#featured-tour">Featured tour</a><a href="#faq">FAQs</a></div><a href="#home">Back to top</a></div></footer>
 <a class="floating whatsapp" href="https://wa.me/918169464449" aria-label="Chat with Dama Holidays on WhatsApp" target="_blank" rel="noopener"><svg><use href="#wa"/></svg></a>
 </body></html>
