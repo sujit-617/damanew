@@ -8,224 +8,169 @@ const trips = [
     "type": "Holidays",
     "image": "kashmir.webp",
     "alt": "A colourful shikara on Dal Lake at sunset",
-    "text": "Glide across Dal Lake in a shikara and spend an afternoon beside the Lidder River.",
+    "text": "Watch shikaras glide past the houseboats on Dal Lake, then trade the city for pine forests in Gulmarg and riverside walks in Pahalgam.",
     "badge": "5 Nights / 6 Days",
     "icon": "time",
     "route": "Srinagar · Gulmarg · Pahalgam",
-    "styles": [
-      "Mountains",
-      "Nature"
-    ],
-    "region": "Jammu and Kashmir",
-    "aliases": "Dal lake",
-    "duration": "week"
+    "extra": "Spend a quiet morning at a Mughal garden in Srinagar. In Pahalgam, pack a picnic for a slow afternoon by the Lidder River.",
+    "tip": "If a gondola ride is a priority, tell us before choosing your Gulmarg date so we can check ticket options.",
+    "style": "Mountains"
   },
   {
     "name": "Char Dham Yatra",
     "type": "Pilgrimage",
     "image": "char-dham-yatra.webp",
     "alt": "Colourful façade of Badrinath Temple in the Himalayas",
-    "text": "Plan the four shrines around temple opening dates, with extra time for mountain travel and rest.",
+    "text": "Visit the four Himalayan shrines of Uttarakhand, from the river valleys of Yamunotri and Gangotri to the mountain temples of Kedarnath and Badrinath.",
     "badge": "4 Dhams",
     "icon": "pin",
     "route": "Yamunotri · Gangotri · Kedarnath · Badrinath",
-    "styles": [
-      "Pilgrimage",
-      "Mountains"
-    ],
-    "region": "Uttarakhand",
-    "aliases": "Chardham haridwar",
-    "duration": "flexible"
+    "extra": "Include a stop at Devprayag to see the Alaknanda and Bhagirathi meet. Allow a separate evening for the Ganga aarti in Haridwar.",
+    "tip": "Share your group’s preferred walking distance and rest days. We can adjust overnight stops around temple dates and registration.",
+    "style": "Pilgrimage"
   },
   {
     "name": "Goa",
     "type": "Holidays",
     "image": "goa.webp",
     "alt": "A palm-lined beach and a fishing boat on the Goan coast",
-    "text": "Pair a walk through the colourful streets of Fontainhas with sunset on a quiet stretch of beach.",
+    "text": "Wander through the colourful lanes of Fontainhas in Panaji, try a Goan thali and finish the day with a long walk along the sand at Candolim.",
     "badge": "3 Nights / 4 Days",
     "icon": "time",
     "route": "Candolim · Panaji · Colva",
-    "styles": [
-      "Beaches & backwaters",
-      "Heritage"
-    ],
-    "region": "Goa",
-    "aliases": "Panjim North South goa",
-    "duration": "short"
+    "extra": "For a slower beach day, head south to Colva. If you prefer architecture, pair a Panaji walk with the churches of Old Goa.",
+    "tip": "For a short break, choose one beach as your base. Let us know if cafés and markets or a quieter stretch of coast matter more.",
+    "style": "Beaches & backwaters"
   },
   {
     "name": "Rajasthan",
     "type": "Holidays",
     "image": "rajasthan.jpg",
     "alt": "Amber Fort in Jaipur in golden light",
-    "location": "Jaipur, Rajasthan",
-    "text": "Explore Amber Fort, wander the blue lanes of Jodhpur and watch dusk settle over Lake Pichola.",
+    "text": "Explore Amber Fort in Jaipur, look out over Jodhpur’s blue houses from Mehrangarh Fort and watch the lights come on around Lake Pichola in Udaipur.",
     "badge": "6 Nights / 7 Days",
     "icon": "time",
     "route": "Jaipur · Jodhpur · Udaipur",
-    "styles": [
-      "Heritage"
-    ],
-    "region": "Rajasthan",
-    "aliases": "Amber Fort",
-    "duration": "week"
+    "extra": "Ask about a block-printing workshop near Jaipur or set aside an evening to browse the textiles and spices around Jodhpur’s clock tower.",
+    "tip": "Leave the mornings for forts and the afternoons for shaded courtyards. Tell us if you prefer a heritage stay or a central hotel.",
+    "style": "Heritage"
   },
   {
     "name": "Kerala",
     "type": "Holidays",
     "image": "kerala.jpg",
     "alt": "A traditional houseboat on the Kerala backwaters",
-    "location": "Alleppey, Kerala",
-    "text": "Start with tea gardens in the hills and end with a houseboat stay on the backwaters.",
+    "text": "Walk the waterfront in Fort Kochi, wind through the tea estates of Munnar and watch village life pass by from a houseboat on the Alleppey backwaters.",
     "badge": "4 Nights / 5 Days",
     "icon": "time",
     "route": "Kochi · Munnar · Alleppey",
-    "styles": [
-      "Beaches & backwaters",
-      "Nature",
-      "Mountains"
-    ],
-    "region": "Kerala",
-    "aliases": "Cochin Alappuzha",
-    "duration": "week"
+    "extra": "Try a tea tasting in the hills or take a small boat along a narrow canal to see the paddy fields and waterside homes up close.",
+    "tip": "Choose between a day cruise and a night on board. Share your room and meal preferences when requesting a houseboat quote.",
+    "style": "Beaches & backwaters"
   },
   {
     "name": "Kedarnath",
     "type": "Pilgrimage",
     "image": "kedarnath.webp",
     "alt": "Kedarnath Temple against snow-covered peaks",
-    "text": "Follow the Mandakini Valley towards the shrine. Plan around registration and seasonal access.",
+    "text": "Travel through the Mandakini Valley towards Gaurikund, the starting point for the mountain walk to Kedarnath Temple beneath the snow peaks.",
     "badge": "Uttarakhand",
     "icon": "pin",
     "route": "Guptkashi · Gaurikund · Kedarnath",
-    "styles": [
-      "Pilgrimage",
-      "Mountains"
-    ],
-    "region": "Uttarakhand",
-    "aliases": "Kedarnath Yatra",
-    "duration": "flexible"
+    "extra": "Consider a stop at Vishwanath Temple in Guptkashi or a quiet evening in the valley before travelling on to Gaurikund.",
+    "tip": "Discuss walking requirements and overnight stays before booking transfers. Keep time for registration and possible changes to mountain access.",
+    "style": "Pilgrimage"
   },
   {
     "name": "Northeast India",
     "type": "Holidays",
     "image": "northeast-india.webp",
     "alt": "Waterfalls cascading over lush cliffs in Meghalaya",
-    "text": "Visit the waterfalls around Sohra and take a day trip to the banks of the Umngot River.",
+    "text": "Explore Assam and Meghalaya, from the banks of the Brahmaputra in Guwahati to Shillong’s cafés, the waterfalls of Sohra and the Umngot River at Dawki.",
     "badge": "6 Nights / 7 Days",
     "icon": "time",
     "route": "Guwahati · Shillong · Sohra · Dawki",
-    "styles": [
-      "Nature",
-      "Mountains"
-    ],
-    "region": "Assam Meghalaya",
-    "aliases": "North East India Cherrapunji",
-    "duration": "week"
+    "extra": "Add a lakeside break at Umiam or ask about the walks to Meghalaya’s living root bridges. Some visits involve many steps.",
+    "tip": "Choose a waterfall trip or a day on the river as your priority. River clarity and boating conditions vary with rainfall.",
+    "style": "Nature"
   },
   {
     "name": "12 Jyotirlinga Yatra",
     "type": "Pilgrimage",
     "image": "12-jyotirlinga-yatra.webp",
     "alt": "Somnath Temple overlooking the Arabian Sea",
-    "text": "Choose a regional circuit or plan all twelve shrines in stages. Allow for seasonal access at Kedarnath.",
+    "text": "Visit the twelve Shiva shrines in regional groups, from Somnath on the Gujarat coast to Kashi Vishwanath beside the Ganga and Rameswaram in Tamil Nadu.",
     "badge": "12 temples",
     "icon": "pin",
     "route": "Somnath · Ujjain · Kashi · Rameswaram",
-    "styles": [
-      "Pilgrimage",
-      "Heritage"
-    ],
-    "region": "Gujarat Madhya Pradesh Uttar Pradesh Tamil Nadu Maharashtra Jharkhand Andhra Pradesh Uttarakhand",
-    "aliases": "12 Jyotirling jothirling jyotirlingas varanasi kedarnath trimbakeshwar nageshwar mahakaleshwar omkareshwar grishneshwar bhimashankar mallikarjun baidyanath",
-    "duration": "flexible"
+    "extra": "Pair Mahakaleshwar in Ujjain with Omkareshwar on the Narmada, or explore the Maharashtra circuit of Trimbakeshwar, Bhimashankar and Grishneshwar.",
+    "tip": "Tell us which shrines you have already visited. We can plan shorter circuits and keep the Kedarnath leg separate for seasonal access.",
+    "style": "Pilgrimage"
   },
   {
     "name": "South India",
     "type": "Holidays",
     "image": "south-india.webp",
     "alt": "Colourful temple towers in Madurai, Tamil Nadu",
-    "text": "See the towers of Meenakshi Temple, cross Pamban Bridge and catch sunrise at India’s southern tip.",
+    "text": "Admire the painted towers of Madurai’s Meenakshi Temple, cross the sea to Rameswaram and watch the sunrise on the coast at Kanyakumari.",
     "badge": "6 Nights / 7 Days",
     "icon": "time",
     "route": "Madurai · Rameswaram · Kanyakumari",
-    "styles": [
-      "Heritage",
-      "Pilgrimage"
-    ],
-    "region": "Tamil Nadu",
-    "aliases": "South Indian temples",
-    "duration": "week"
+    "extra": "Explore the pillared corridors of Ramanathaswamy Temple. For a coastal detour, ask about the road to Dhanushkodi between stretches of blue water.",
+    "tip": "Share your preferred darshan times and how much time to leave for meals and rest between towns.",
+    "style": "Heritage"
   },
   {
     "name": "Amarnath Yatra",
     "type": "Pilgrimage",
     "image": "amarnath-yatra.webp",
     "alt": "Pilgrims approaching the Amarnath cave in the mountains of Kashmir",
-    "text": "Coordinate your arrival and return transfers with the route and date on your official yatra permit.",
+    "text": "Plan your journey from Srinagar to the Amarnath cave through Pahalgam or Baltal, with transfers and overnight stops matched to your registered route.",
     "badge": "Seasonal yatra",
     "icon": "pin",
     "route": "Srinagar · Pahalgam or Baltal · Holy Cave",
-    "styles": [
-      "Pilgrimage",
-      "Mountains"
-    ],
-    "region": "Jammu and Kashmir",
-    "aliases": "Amarnath ji",
-    "duration": "flexible"
+    "extra": "If you have extra days in Kashmir, consider a shikara ride on Dal Lake or a quiet stay in Pahalgam after the pilgrimage.",
+    "tip": "Share the date and route on your yatra permit before arranging transfers. Confirm registration and current access requirements with the shrine board.",
+    "style": "Pilgrimage"
   },
   {
     "name": "Himachal Pradesh",
     "type": "Holidays",
     "image": "himachal.jpg",
     "alt": "Snow-capped Himalayan peaks and a green mountain meadow",
-    "location": "Himachal Pradesh, India",
-    "text": "Walk along the Ridge, stop by the Beas River and explore the meadows beyond Manali.",
+    "text": "Stroll along Shimla’s Ridge and Mall Road, follow the Beas Valley towards Manali and spend a day among the mountain views of Solang Valley.",
     "badge": "5 Nights / 6 Days",
     "icon": "time",
     "route": "Shimla · Manali · Solang Valley",
-    "styles": [
-      "Mountains",
-      "Nature"
-    ],
-    "region": "Himachal Pradesh",
-    "aliases": "Kufri",
-    "duration": "week"
+    "extra": "Walk through the cedar trees around Hadimba Temple or stop for a leisurely lunch in Old Manali. Ask which valley activities are available on your dates.",
+    "tip": "Keep the road journey between Shimla and Manali free of long sightseeing stops, especially if you are travelling with children.",
+    "style": "Mountains"
   },
   {
     "name": "Mallikarjun Jyotirlinga",
     "type": "Pilgrimage",
     "image": "mallikarjun-jyotirlinga.webp",
     "alt": "Nandi and a temple tower from the Divine Darshan tour poster",
-    "location": "Srisailam, Andhra Pradesh",
-    "text": "Plan your darshan and a visit to Pathala Ganga. Ask Bhavika to confirm the next group departure.",
+    "text": "Visit the Mallikarjuna and Bhramaramba shrines in Srisailam, then take in the Krishna River at Pathala Ganga amid the forested Nallamala hills.",
     "badge": "4 Nights / 5 Days",
     "icon": "time",
     "route": "Srisailam Temple · Krishna River",
-    "styles": [
-      "Pilgrimage"
-    ],
-    "region": "Andhra Pradesh",
-    "aliases": "Mallikarjuna Jyotirling",
-    "duration": "week"
+    "extra": "Leave time to explore the temple complex between darshan and the river visit. Ask about an evening near the temple if you prefer a slower pace.",
+    "tip": "Check the next Divine Darshan group departure with Bhavika and ask about the pickup point, room sharing and meals.",
+    "style": "Pilgrimage"
   },
   {
     "name": "Agra",
     "type": "Holidays",
     "image": "tajmahal.jpg",
     "alt": "The Taj Mahal and its reflecting pool in Agra",
-    "location": "Agra, Uttar Pradesh",
-    "text": "See the Taj Mahal in the soft morning light and explore the sandstone courtyards of Agra Fort.",
+    "text": "See the marble of the Taj Mahal in the morning light, explore the red sandstone courtyards of Agra Fort and enjoy a view across the Yamuna from Mehtab Bagh.",
     "badge": "1 Night / 2 Days",
     "icon": "time",
     "route": "Taj Mahal · Agra Fort · Mehtab Bagh",
-    "styles": [
-      "Heritage"
-    ],
-    "region": "Uttar Pradesh",
-    "aliases": "Tajmahal weekend",
-    "duration": "short"
+    "extra": "Look for floral stone inlay at the Taj Mahal and ask about a craft demonstration in the city. For a longer stay, consider Fatehpur Sikri.",
+    "tip": "Choose your Taj Mahal visit first and check opening days before booking trains. An overnight stay makes an early start easier.",
+    "style": "Heritage"
   }
 ];
 const scenes=[
@@ -291,29 +236,11 @@ hero.addEventListener('touchend',e=>{
   touchStart=null;
 });
 
-const finder=$('#finder');
-const query=$('#query'),interest=$('#style'),duration=$('#length');
-let selectedType='All Trips', expanded=false, criteria={};
-const normalise=str=>str.toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g,' ').trim();
+let selectedType='All Trips', expanded=false;
 const pageSize=6;
-trips.map(t=>t.name).sort().forEach(n=>$('#ideas').append(new Option(n,n)));
-function tripMatches(t){
-  const {term,kind,length}=criteria;
-  if(selectedType!=='All Trips' && selectedType!==t.type)return false;
-  if(kind && !t.styles.includes(kind))return false;
-  if(length && t.duration!==length)return false;
-  if(!term)return true;
-  const corpus=normalise([t.name,t.route,t.text,t.region,t.aliases||'',...t.styles].join(' '));
-  return normalise(term).split(' ').every(word=>corpus.includes(word));
-}
 function renderTrips(){
-  const items=trips.map((t,i)=>({t,i})).filter(({t})=>tripMatches(t));
-  const filters=[criteria.term,criteria.kind,criteria.label].filter(Boolean);
+  const items=trips.map((t,i)=>({t,i})).filter(({t})=>selectedType==='All Trips'||selectedType===t.type);
   const count=items.length;
-  $('#results').hidden=filters.length===0;
-  $('#result-text').textContent=count+(count===1?' trip':' trips')+' · '+filters.join(' · ');
-  $('#no-matches').hidden=count>0;
-  $('#cards').hidden=count===0;
   $('#cards').innerHTML=items.slice(0,expanded?count:pageSize).map(({t,i})=>
     `<article class="card">
       <div class="image-box">
@@ -324,7 +251,11 @@ function renderTrips(){
       <div class="card-info">
         <div class="stops">${icon('pin')}<span>${t.route}</span></div>
         <p>${t.text}</p>
-        <div class="card-bottom"><span>${t.styles[0]}</span><button class="quote" data-index="${i}" aria-label="Request a quote for ${t.name}">Request Quote</button></div>
+        <details class="trip-notes">
+          <summary>Travel tips<span class="sr-only"> for ${t.name}</span></summary>
+          <p>${t.extra}</p><strong>Planning your visit</strong><p>${t.tip}</p>
+        </details>
+        <div class="card-bottom"><span>${t.style}</span><button class="quote" data-index="${i}" aria-label="Request a quote for ${t.name}">Request Quote</button></div>
       </div>
     </article>`
   ).join('');
@@ -334,33 +265,13 @@ function renderTrips(){
   more.innerHTML=(expanded?'Show fewer trips':'Show all '+count+' trips')+icon('next');
   $$('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===selectedType));
 }
-function jumpToResults(){
-  if(location.hash!=='#trips')history.pushState(null,'','#trips');
-  $('#trips').scrollIntoView({block:'start'});
-}
-function resetSearch(){
-  finder.reset();
-  criteria={};
-  selectedType='All Trips';
-  expanded=false;
-  renderTrips();
-}
-finder.onsubmit=e=>{
-  e.preventDefault();
-  criteria={term:query.value.trim(),kind:interest.value,length:duration.value,
-    label:duration.value?duration.selectedOptions[0].textContent:''};
-  expanded=true;
-  selectedType='All Trips';
-  renderTrips();
-  jumpToResults();
-  $('#trips h2').focus({preventScroll:true});
-};
-$('#trips h2').tabIndex=-1;
-$('#clear-search').onclick=()=>{resetSearch();jumpToResults();$('#filters button').focus({preventScroll:true})};
 $('#show-trips').onclick=()=>{
   expanded=!expanded;
   renderTrips();
-  if(!expanded)jumpToResults();
+  if(!expanded){
+    $('#trips').scrollIntoView({block:'start'});
+    $('#filters button').focus({preventScroll:true});
+  }
   else{
     const firstNew=$$('#cards .card')[pageSize];
     firstNew.scrollIntoView({block:'start'});
@@ -369,15 +280,14 @@ $('#show-trips').onclick=()=>{
 };
 $$('#filters button').forEach(btn=>btn.onclick=()=>{
   selectedType=btn.textContent;
-  expanded=selectedType!=='All Trips'||!!(criteria.term||criteria.kind||criteria.length);
+  expanded=selectedType!=='All Trips';
   renderTrips();
 });
-$$('a[href="#trips"]').forEach(a=>a.addEventListener('click',()=>{resetSearch();expanded=true;renderTrips()}));
+$$('a[href="#trips"]').forEach(a=>a.addEventListener('click',()=>{selectedType='All Trips';expanded=true;renderTrips()}));
 $('#cards').onclick=e=>{
   const button=e.target.closest('button.quote');
   if(button)requestQuote(trips[button.dataset.index].name);
 };
-$('#custom-quote').onclick=()=>requestQuote(criteria.term||criteria.kind||'');
 renderTrips();
 const form=$('#enquiry');
 const {traveller,phone,destination,month}=form.elements;
@@ -457,10 +367,6 @@ if(business.mapQuery){
 }
 if(business.reviews.length){
   $('#reviews').hidden=false;
-  if(business.sampleReviews){
-    $('#reviews h2').textContent='Sample traveller reviews';
-    $('#reviews h2').insertAdjacentHTML('afterend','<p class="disclosure">These examples are fictional and do not represent actual customer feedback.</p>');
-  }
   business.reviews.forEach(r=>{
     const quote=document.createElement('blockquote');
     quote.textContent='“'+r.quote+'”';
@@ -481,3 +387,62 @@ $('.poster-bar button').onclick=()=>posterDialog.close();
 posterDialog.onclick=event=>{
   if(event.target===posterDialog)posterDialog.close();
 };
+
+// Each quadrant of the local image holds a separate travel scene.
+const photos=[
+  {name:'Kashmir',trip:'Kashmir',alt:'A family among the hills and snow peaks of Kashmir'},
+  {name:'Kerala',trip:'Kerala',alt:'Three friends on the backwaters near Alleppey'},
+  {name:'Jaipur',trip:'Rajasthan',alt:'A group enjoying a sunny courtyard in Jaipur'},
+  {name:'Goa',trip:'Goa',alt:'Friends walking together on a palm-lined beach in Goa'}
+];
+const viewer=$('#album-viewer');
+let photoIndex=0, resumeSlides=false;
+function drawPhoto(index){
+  photoIndex=(index+photos.length)%photos.length;
+  const photo=photos[photoIndex];
+  const trip=trips.find(t=>t.name===photo.trip);
+  $('#photo-frame').dataset.photo=photoIndex;
+  $('#photo-frame').setAttribute('aria-label','AI illustration. '+photo.alt);
+  $('#photo-name').textContent=photo.name;
+  $('#photo-description').textContent=trip.text;
+}
+function addPhoto(container,index){
+  const photo=photos[index];
+  const button=document.createElement('button');
+  button.type='button';
+  button.setAttribute('aria-label','Open '+photo.name+' group travel illustration');
+  button.setAttribute('aria-haspopup','dialog');
+  const art=document.createElement('span');
+  art.className='scene-photo';
+  art.dataset.photo=index;
+  const caption=document.createElement('span');
+  caption.className='photo-label';
+  caption.textContent=photo.name;
+  button.append(art,caption);
+  button.onclick=()=>{
+    resumeSlides=playing;
+    setPlayback(false);
+    drawPhoto(index);
+    viewer.showModal();
+    viewer.scrollTop=0;
+  };
+  container.append(button);
+}
+[0,1,3].forEach(i=>addPhoto($('.postcards'),i));
+[2,3,0,1].forEach(i=>addPhoto($('#album'),i));
+viewer.querySelector('.poster-bar button').onclick=()=>viewer.close();
+viewer.addEventListener('close',()=>{if(resumeSlides)setPlayback(true)});
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+$('#photo-prev').onclick=()=>drawPhoto(photoIndex-1);
+$('#photo-next').onclick=()=>drawPhoto(photoIndex+1);
+viewer.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();
+    drawPhoto(photoIndex+(e.key==='ArrowRight'?1:-1));
+  }
+});
+$('#photo-quote').onclick=()=>{
+  viewer.close();
+  requestQuote(photos[photoIndex].trip);
+};
+$('#share-trip').href=waURL('Hello Bhavika, I travelled with Dama Holidays and would like to share a review of my trip.');

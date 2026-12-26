@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#10255a">
 <link rel="icon" href="images/logo.webp">
 <link rel="preload" href="images/kashmir-valley.webp" as="image">
+<link rel="preload" href="images/group-holidays.webp" as="image">
 <link rel="preload" href="fonts/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script defer src="business.js"></script>
@@ -16,7 +17,6 @@
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
 <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/></symbol>
-<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
 <symbol id="pause" viewBox="0 0 24 24"><path d="M8 6v12M16 6v12" stroke-width="3"/></symbol>
 <symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></symbol>
 <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
@@ -53,6 +53,7 @@
 <div class="buttons"><a href="#trips" class="btn yellow"><svg><use href="#compass"/></svg>Explore Trips</a>
 <a class="btn glass whatsapp" href="https://wa.me/918169464449" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chat on WhatsApp</a></div>
 </div>
+<div class="postcards" aria-label="Illustrated group trips" role="group"></div>
 <div class="scene-controls"><button id="autoplay" aria-label="Pause slideshow"><svg aria-hidden="true"><use href="#pause"/></svg></button><button aria-label="Previous destination" id="previous"><svg><use href="#prev"/></svg></button>
 <button aria-label="Next destination" id="nextScene"><svg><use href="#next"/></svg></button>
 <div id="dots"></div>
@@ -60,29 +61,6 @@
 </div>
 </div>
 </section>
-<form class="wrap finder" id="finder" role="search" aria-label="Find a trip in India">
-  <div class="find-field">
-    <svg aria-hidden="true"><use href="#pin"/></svg>
-    <label>Destination<input id="query" type="search" name="query" placeholder="Where in India?" list="ideas" autocomplete="off" maxlength="75"></label>
-    <datalist id="ideas"></datalist>
-  </div>
-  <div class="find-field">
-    <svg aria-hidden="true"><use href="#compass"/></svg>
-    <label>Travel style<select id="style" name="interest">
-      <option value="">All styles</option>
-      <option>Mountains</option><option value="Beaches &amp; backwaters">Coastal</option><option>Heritage</option>
-      <option>Pilgrimage</option><option>Nature</option>
-    </select></label>
-  </div>
-  <div class="find-field">
-    <svg aria-hidden="true"><use href="#calendar"/></svg>
-    <label>Duration<select id="length" name="duration">
-      <option value="">Any length</option><option value="short">2–4 days</option><option value="week">5–7 days</option>
-      <option value="flexible">Flexible</option>
-    </select></label>
-  </div>
-  <button class="btn primary" type="submit"><svg aria-hidden="true"><use href="#search"/></svg>Find Trips</button>
-</form>
 <section class="wrap highlight" id="featured-tour" aria-labelledby="featured-title">
   <div class="tour-feature">
     <button class="poster-preview" aria-label="Enlarge Mallikarjun tour poster" aria-haspopup="dialog" data-poster>
@@ -117,9 +95,7 @@
 <div id="filters" role="group" aria-label="Filter trips">
 <button aria-pressed="true">All Trips</button><button aria-pressed="false">Holidays</button><button aria-pressed="false">Pilgrimage</button>
 </div></div>
-<div id="results" hidden><span id="result-text" role="status"></span><div class="search-actions"><a href="#finder">Edit search</a><button id="clear-search">Clear</button></div></div>
 <div id="cards" aria-live="polite"></div>
-<div id="no-matches" hidden><h3>Let’s plan a custom trip</h3><p>Try a different destination or trip length, or ask Bhavika for a personalised quote.</p><button class="btn primary" id="custom-quote">Request Quote</button></div>
 <div class="expand-row"><button id="show-trips" class="btn" aria-expanded="false" aria-controls="cards"></button></div>
 </section>
 <section class="section tint" id="services"><div class="wrap">
@@ -137,7 +113,34 @@
 <p>Share your dates and budget with Bhavika Dama. Together, you can choose where to stay, how much time to spend on the road and which stops deserve an extra day.</p>
 <p id="experience" hidden></p><a href="#contact" class="btn primary">Talk to Bhavika</a></div>
 </section>
-<section class="section tint" id="reviews" hidden><div class="wrap"><div class="label">Traveller stories</div><h2>In their own words</h2><div id="quotes"></div></div></section>
+<section class="section" id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap album-layout">
+    <div class="album-copy">
+      <div class="label">Group holidays</div>
+      <h2 id="gallery-title">India looks better together</h2>
+      <p>Take your parents to the meadows of Kashmir or bring old friends back together on a houseboat in Kerala. Pick a scene to explore a group holiday.</p>
+      <div class="review-invite">
+        <h3>Travelled with Dama Holidays?</h3>
+        <p>Send Bhavika a favourite group photo or a short review. Tell us which place you visited and what you’d recommend to another family.</p>
+        <a class="btn primary" id="share-trip" target="_blank" rel="noopener" href="https://wa.me/918169464449"><svg aria-hidden="true"><use href="#wa"/></svg>Share your review</a>
+      </div>
+    </div>
+    <figure>
+      <div id="album"></div>
+      <figcaption>AI-generated travel inspiration</figcaption>
+    </figure>
+  </div>
+  <dialog id="album-viewer" aria-labelledby="photo-name">
+    <div class="poster-bar"><strong>Group holidays</strong><button type="button" aria-label="Close gallery" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button></div>
+    <div id="photo-frame" class="scene-photo" role="img"></div>
+    <div class="photo-copy" aria-live="polite">
+      <div class="photo-bar"><h3 id="photo-name"></h3><button aria-label="Previous photo" id="photo-prev"><svg><use href="#prev"/></svg></button><button aria-label="Next photo" id="photo-next"><svg><use href="#next"/></svg></button></div>
+      <p id="photo-description"></p>
+      <div class="photo-action"><span>AI-generated travel scene</span><button class="btn primary" id="photo-quote">Request Quote</button></div>
+    </div>
+  </dialog>
+</section>
+<section class="section tint" id="reviews" hidden><div class="wrap"><div class="label">Customer reviews</div><h2>In their own words</h2><div id="quotes"></div></div></section>
 <section id="faq" class="wrap section faq-section" aria-labelledby="faq-title">
   <div>
     <div class="label">Travel questions</div>
@@ -174,6 +177,6 @@
 </form>
 </div><div id="map" class="wrap" hidden></div></section>
 </main>
-<footer><div class="wrap"><span>© <span id="year"></span> Dama Holidays</span><div class="foot-links"><a href="#trips">Trips</a><a href="#featured-tour">Featured tour</a><a href="#faq">FAQs</a></div><a href="#home">Back to top</a></div></footer>
+<footer><div class="wrap"><span>© <span id="year"></span> Dama Holidays</span><div class="foot-links"><a href="#trips">Trips</a><a href="#featured-tour">Featured tour</a><a href="#gallery">Gallery</a><a href="#faq">FAQs</a></div><a href="#home">Back to top</a></div></footer>
 <a class="floating whatsapp" href="https://wa.me/918169464449" aria-label="Chat with Dama Holidays on WhatsApp" target="_blank" rel="noopener"><svg><use href="#wa"/></svg></a>
 </body></html>

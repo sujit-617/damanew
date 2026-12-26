@@ -167,7 +167,6 @@ footer .wrap{padding-right:3.3rem;font-size:.83rem}
 #filters{display:grid;grid-template-columns:1fr 1fr 1.2fr;width:100%}.buttons{flex-direction:column;align-items:flex-start}.hero-content{padding-top:2.65rem}#dots{display:none}.place{max-width:56%}.card-bottom{font-size:.85rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-.disclosure{margin-top:.75rem;color:var(--muted)}
 #experience{font-weight:bold;color:var(--blue);display:flex;align-items:center;gap:12px}
 #experience:before{content:'';width:27px;height:27px;background:var(--blue);clip-path:polygon(50% 0,63% 10%,80% 9%,87% 26%,100% 39%,94% 54%,95% 72%,78% 79%,68% 96%,50% 90%,32% 96%,23% 79%,5% 72%,6% 54%,0 39%,13% 26%,20% 9%,37% 10%,50% 0,50% 21%,18% 43%,44% 71%,80% 34%,74% 27%,44% 56%,25% 36%,50% 21%)}
 #map a{display:inline-block;margin-top:.6rem;text-decoration:underline;text-underline-offset:4px}
@@ -229,7 +228,7 @@ body:has(.poster-dialog[open]){overflow:hidden}
 }
 @media(max-height:540px){.poster-dialog{width:min(96vw,720px)}}
 
-/* Scenic carousel and trip finder */
+/* Scenic carousel */
 :root{--blue:#1258c9;--yellow:#ffda51}
 nav{gap:clamp(1rem,1.7vw,1.8rem)}
 .nav-bar{gap:.7rem}
@@ -255,21 +254,10 @@ em{font-size:1.32em}
 #nextScene{order:5}
 .intro{animation:arrive .7s ease-out both}
 @keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.finder{position:relative;z-index:2;display:grid;grid-template-columns:1.18fr 1.1fr .99fr auto;align-items:center;margin-top:-52px;padding:1.35rem 1.55rem 1.35rem .25rem;min-height:106px;box-shadow:0 10px 35px #0d34501a,0 1px 5px #091d350e;border-radius:21px}
-.find-field{display:flex;align-items:center;gap:.95rem;min-width:0;padding-inline:clamp(1.25rem,2.2vw,2.6rem)}
-.find-field+.find-field{border-left:1px solid #d9e1ec}
-.find-field>svg{width:1.8rem;height:1.8rem;color:var(--blue);stroke-width:1.7}
-.find-field label{flex:1;min-width:0;font-size:1.02rem;line-height:1.4;cursor:pointer}
-.find-field :is(input,select){height:30px;margin:1px 0 0;border:0;padding:0 .1rem 0 0;line-height:1.3;font-size:.98rem;color:var(--muted);border-radius:4px}
-.find-field input::placeholder{color:var(--muted);opacity:1}
-.find-field select{background-position:right 0 center;cursor:pointer;text-overflow:ellipsis;padding-right:1.2rem}
-.find-field :is(input,select):focus-visible{outline:2px solid var(--blue)}
-.finder .btn{min-height:57px;padding-inline:clamp(1.25rem,2.2vw,2.65rem);font-size:1.04rem;border-radius:15px}
 .highlight{padding-top:clamp(2.6rem,3.5vw,3.5rem)}
 .tour-feature{background:linear-gradient(109deg,#ffedc8,#fffaf1 47%,#fff4db);box-shadow:0 6px 24px #86651909}
 .feature-copy h2{font-size:clamp(2.2rem,3.35vw,3.3rem)}
 .feature-actions .btn svg{width:1.4rem;height:1.4rem}
-#trips h2:focus{outline:0}
 #trips .section-top{align-items:center}
 .card{box-shadow:0 5px 19px #0b284810;transition:box-shadow .3s,transform .3s;scroll-margin-top:1.1rem;animation:arrive .45s ease-out both}
 .card:hover{box-shadow:0 11px 32px #0e376020}
@@ -284,15 +272,11 @@ em{font-size:1.32em}
 .card-bottom{padding-top:.9rem;justify-content:space-between}
 .card-bottom>span{font-size:.86rem;color:var(--muted);font-weight:400;line-height:1.25}
 .card-bottom .quote{width:auto;padding:.55rem 1rem;white-space:nowrap}
-#results{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:1.4rem 0 0;color:var(--muted);overflow-wrap:anywhere}
-#clear-search{flex-shrink:0;color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .expand-row{text-align:center;margin:2.1rem auto 0}
 #show-trips{color:var(--blue);border:1px solid #a1bfea}
 #show-trips:hover,.faq-section .btn:hover{background:#e5f0ff}
 #show-trips svg{transform:rotate(90deg);width:1rem}
 #show-trips[aria-expanded=true] svg{transform:rotate(-90deg)}
-#no-matches{text-align:center;background:#f3f8ff;border-radius:20px;margin-top:1.6rem;padding:2.5rem 1.25rem}
-#no-matches p{margin:.7rem auto 1.4rem;max-width:30rem;color:var(--muted)}
 /* Services, traveller stories and questions */
 #services{background:linear-gradient(100deg,#061940f7,#0a3263df),url(images/himachal.jpg) center 50%/cover;color:#fff}
 #services .label{color:#ffdd6c}
@@ -323,11 +307,6 @@ em{font-size:1.32em}
 .nav-bar .phone{display:none}
 }
 @media(max-width:1060px){
-.finder{padding:1rem 1.15rem 1rem .3rem;min-height:98px;grid-template-columns:1.1fr 1.12fr 1fr auto}
-.find-field{padding-inline:1rem;gap:10px}
-.find-field>svg{width:22px;height:22px}
-.find-field :is(input,select){font-size:.92rem}
-.finder .btn{padding-inline:1rem}
 .card-info{padding-inline:1rem}
 }
 @media(max-width:960px){
@@ -345,19 +324,10 @@ nav.open{display:grid;gap:0}nav a{padding:.58rem 0}nav a[aria-current]:after{dis
 .actions{gap:1rem}
 .hero-content{min-height:535px}
 h1{font-size:3.8rem}
-.find-field{padding-inline:.85rem;gap:7px}
-.find-field label{font-size:.94rem}
-.finder .btn{font-size:.93rem}
 }
 @media(max-width:800px){
 .hero h1{font-size:3.5rem}
 #scenes img:first-child{object-position:66% center}
-.finder{display:grid;grid-template-columns:1fr 1fr;padding:1.25rem;gap:1rem 0;margin-top:-60px}
-.find-field{padding-inline:.85rem}
-.find-field:nth-child(3){border:0}
-.find-field>svg{width:24px;height:24px}
-.finder .btn{margin:0 .8rem}
-.find-field :is(input,select){font-size:1rem}
 .scene-controls{bottom:5.1rem}
 .faq-section{grid-template-columns:1fr;gap:1.7rem}
 .foot-links{display:none}
@@ -375,16 +345,6 @@ h1{font-size:3.8rem}
 #dots button{padding-inline:3px}
 #dots button:after{width:6px;height:6px}
 #dots button[aria-pressed=true]:after{width:17px}
-.finder{border-radius:18px;padding:1rem 1.1rem 1.1rem;gap:.95rem 0}
-.find-field{padding:0;gap:7px}
-.find-field:first-child{grid-column:1/-1;padding-bottom:.65rem;border-bottom:1px solid #dce5f1}
-.find-field:nth-child(2){border-left:none;padding-right:9px}
-.find-field:nth-child(3){border-left:1px solid #dce5f1;padding-left:12px}
-.find-field>svg{width:20px;height:20px}
-.find-field label{font-size:.9rem}
-.find-field input,.find-field select{height:26px;font-size:.92rem}
-.find-field select{background-size:16px}
-.finder .btn{grid-column:1/-1;margin:0;min-height:47px;font-size:1rem;border-radius:12px}
 .highlight{padding-top:1.75rem}
 #filters{display:flex;flex-wrap:nowrap}
 #filters button{flex:1}
@@ -396,13 +356,11 @@ h1{font-size:3.8rem}
 .card-info{padding:1.1rem 1.2rem}
 .questions summary{font-size:1.06rem}
 .questions details p{padding:0}
-#results{font-size:.92rem}
 }
 @media(max-width:380px){
 .hero-content{min-height:525px;padding-top:2.45rem}
 #dots{display:none}
 .scene-controls #location{margin-left:5px;margin-right:auto;max-width:56%}
-.find-field:nth-child(n+2)>svg{display:none}
 .card-bottom .quote{padding-inline:.7rem;font-size:.88rem}
 }
 @media(prefers-reduced-motion:reduce){
@@ -410,15 +368,89 @@ h1{font-size:3.8rem}
 .intro,.card,.questions details p{animation:none}
 }
 
-.search-actions{display:flex;gap:1rem;flex:none;color:var(--blue);font-weight:700}
-.search-actions a{text-decoration:underline;text-underline-offset:4px}
-#finder{scroll-margin-top:1.4rem}
-@media(min-width:801px){
-  #cards:has(>.card:only-child){grid-template-columns:1fr}
-  #cards>.card:only-child{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
-  #cards>.card:only-child .image-box{aspect-ratio:auto;min-height:255px}
-  #cards>.card:only-child .image-box img{position:absolute;inset:0}
-  #cards>.card:only-child .card-info{padding:clamp(1.5rem,3vw,3rem);justify-content:center}
-  #cards:has(>.card:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+/* A stack of illustrated travel prints */
+.hero-content{min-height:clamp(550px,42vw,680px);padding:3.4rem 0 6.25rem;justify-content:space-between}
+.scene-controls{bottom:1.65rem}
+#scenes:after{background:linear-gradient(90deg,#021e42c2,#03265a75 38%,#04245418 75%),linear-gradient(0deg,#00122dae,transparent 36%)}
+.scene-photo{display:block;background:url(images/group-holidays.webp) no-repeat;background-size:200% 200%;aspect-ratio:1.5}
+[data-photo="0"]{background-position:0 0}
+[data-photo="1"]{background-position:100% 0}
+[data-photo="2"]{background-position:0 100%}
+[data-photo="3"]{background-position:100% 100%}
+.postcards{width:46%;position:relative;aspect-ratio:1.34;flex:none;isolation:isolate}
+.postcards button{position:absolute;background:#fffdfa;box-shadow:0 12px 30px #00183b48,0 1px 4px #06122a45;border-radius:4px;width:53%;padding:1.5% 1.5% 1%;color:var(--navy);font:700 clamp(1.15rem,1.8vw,1.75rem)/1.23 Caveat,cursive;transition:transform .26s;cursor:zoom-in;transform:rotate(var(--angle))}
+.postcards button:nth-child(1){--angle:-8deg;top:-1%;left:-3%;width:49%;z-index:1}
+.postcards button:nth-child(2){--angle:9deg;top:21%;right:0}
+.postcards button:nth-child(3){--angle:-3deg;left:11%;bottom:-5%;width:50%}
+.postcards button:first-child:before,.postcards button:nth-child(2):before{content:"";position:absolute;top:-5%;left:34%;width:33%;height:10%;background:#ffe5a5cf;transform:rotate(3deg);box-shadow:inset 0 0 3px #eca12d38}
+.postcards button:nth-child(2):before{transform:rotate(-6deg)}
+.postcards button:hover,.postcards button:focus-visible{transform:translateY(-6px) rotate(0) scale(1.06);z-index:5}
+.photo-label{display:block}
+.postcards .photo-label{padding-top:1%}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.trip-notes{margin:auto 0 .75rem}
+.trip-notes summary{font-weight:700;color:var(--blue);cursor:pointer;display:flex;align-items:center;gap:.5rem;min-height:40px}
+.trip-notes summary::-webkit-details-marker{display:none}
+.trip-notes summary:after{content:"+";display:grid;place-items:center;background:#e9f3ff;border-radius:50%;width:22px;height:22px}
+.trip-notes[open] summary:after{content:"−"}
+.trip-notes p{margin:.3rem 0 .85rem}
+.card-bottom{margin-top:0}
+.card-info>p{margin-bottom:.35rem}
+#gallery{background:linear-gradient(110deg,#eff8ff,#f7faff)}
+.album-layout{display:grid;grid-template-columns: .8fr 1.2fr;gap:6%;align-items:center}
+.album-copy p,#photo-description{color:var(--muted);margin-top:1rem}
+.review-invite{margin-top:1.55rem;padding-top:1.35rem;border-top:1px solid #cedff2}
+.review-invite h3{font-size:1.28rem;letter-spacing:-.03em}
+.review-invite p{margin:.48rem 0 1.35rem}
+.album-layout figure{margin:0}
+#album{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+#album button{border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in;background:#e1edff}
+#album .scene-photo{transition:transform .32s}
+#album button:hover .scene-photo{transform:scale(1.05)}
+#album .photo-label{position:absolute;inset:auto 0 0;color:white;background:linear-gradient(transparent,#00183abc);padding:12% 6% 4%;font:700 clamp(1.4rem,2vw,2rem)/1.1 Caveat,cursive;text-align:left}
+.album-layout figcaption{font-size:.86rem;color:var(--muted);text-align:center;margin-top:.75rem}
+body:has(#album-viewer[open]){overflow:hidden}
+#album-viewer{border:none;border-radius:18px;padding:0;color:var(--navy);width:min(94vw,650px,84dvh);max-width:94vw;max-height:94dvh;overscroll-behavior:contain}
+#album-viewer::backdrop{background:#031631d1;backdrop-filter:blur(5px)}
+#album-viewer .poster-bar{z-index:1}
+.photo-copy{padding:1.1rem 1.5rem 1.3rem}
+.photo-bar,.photo-action{display:flex;align-items:center;gap:.6rem}
+.photo-bar h3{margin-right:auto;font-size:1.6rem;letter-spacing:-.04em}
+.photo-bar button{width:42px;height:42px;background:#eff6ff;border-radius:50%;display:grid;place-items:center;color:var(--blue)}
+.photo-bar button:hover{color:white;background:var(--blue)}
+#photo-description{margin:.55rem 0 1.2rem}
+.photo-action{justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:.86rem}
+.photo-action .btn{min-height:45px;font-size:.95rem}
+@media(min-width:801px) and (max-width:1080px){
+  .intro{width:53%}
+  h1{font-size:6.8vw}
+  .buttons{gap:.65rem}
+  .buttons .btn{font-size:.92rem;padding:0 .86rem;gap:.4rem}
+  .postcards{width:44%}
+  .hero-content{min-height:485px}
+  .album-layout{grid-template-columns:1fr 1.22fr;gap:4%}
 }
-@media(max-width:600px){#results{flex-wrap:wrap}}
+@media(max-width:800px){
+  .hero-content{flex-direction:column;align-items:flex-start;justify-content:center;padding:2.8rem 0 5.3rem;gap:2rem;min-height:auto}
+  .postcards{display:flex;width:min(100%,520px);aspect-ratio:auto;margin:.3rem auto 0}
+  .postcards button:nth-child(n){position:relative;inset:auto;z-index:auto;width:35%;flex:none;font-size:clamp(1.05rem,3.4vw,1.4rem);padding:1%;border-radius:3px}
+  .postcards button:nth-child(2){order:3;--angle:7deg;margin-left:-2.5%}
+  .postcards button:nth-child(3){--angle:-1deg;margin:-4% 0 4% -2.5%;z-index:1}
+  .postcards button:nth-child(n):hover,.postcards button:nth-child(n):focus-visible{z-index:2}
+  .scene-controls{bottom:1.15rem}
+  .album-layout{grid-template-columns:1fr;gap:1.75rem}
+  .album-copy{display:contents}
+  .album-copy>p{margin-top:-1rem}
+  .album-copy>.label{margin-bottom:-1.05rem}
+  .review-invite{order:2;margin-top:0}
+}
+@media(max-width:660px){
+  .hero-content{padding:2.1rem 0 5.2rem;gap:2rem}
+  .intro p{margin:1rem 0 1.25rem}
+  #album{gap:.65rem}
+  #album button{border-radius:11px}
+  #album .photo-label{font-size:1.3rem}
+  .photo-copy{padding:1rem}
+  .photo-action .btn{width:100%}
+  #scenes:after{background:linear-gradient(90deg,#051b40b5,#03235a23),linear-gradient(180deg,#02224855,transparent 40%,#011a42bf)}
+}
